@@ -227,7 +227,7 @@ inventory = ./my-custom-inventory
 
 ---
 
-## Running Playbooks
+## Running Playbooks .
 
 Playbooks live inside the `playbooks/` folder. You always run them like:
 
