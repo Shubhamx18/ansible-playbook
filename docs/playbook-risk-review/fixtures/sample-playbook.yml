@@ -1,0 +1,16 @@
+---
+- name: Offline example
+  hosts: all
+  tasks:
+    - name: Print a version
+      ansible.builtin.command: echo example
+    - name: Create file only when absent
+      ansible.builtin.command:
+        cmd: touch /tmp/example-only
+        creates: /tmp/example-only
+    - name: Hide errors during a lab
+      ansible.builtin.shell: exit 1
+      ignore_errors: true
+    - name: Describe status without a change
+      ansible.builtin.command: echo checking
+      changed_when: false
